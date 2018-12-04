@@ -1,0 +1,103 @@
+#搜索引擎
+##全文搜索引擎 search engine_full-text
+###[[ASK 支持自然提问的搜索引擎|http://www.ask.com/]]
+###[[Google谷歌 全球规模最大的搜索引擎|http://www.google.com/]]
+###[[有道 网易旗下中文搜索引擎|http://www.youdao.com/]]
+###[[Baidu百度 全球最大的中文搜索引擎|https://www.baidu.com/]]
+###[[360搜索 360旗下搜索引擎服务|https://www.so.com/]]
+###[[acesse 全球智能化国际搜索引擎|https://acesse.com/]]
+###[[天网 中英文搜索引擎|http://e.pku.edu.cn/]]
+###[[AltaVista 全球最知名的网上搜寻引擎公司之一|http://www.altavista.com/]]
+###[[Acoon 德国独立搜索引擎|http://www.acoon.de/]]
+###[[Alleba 菲律宾搜索引擎|http://www.alleba.com]]
+###[[AllTheWeb 挪威搜索引擎|http://www.alltheweb.com/]]
+###[[Lycos西班牙搜索引擎|http://www.lycos.com/]]
+###[[Web Wombat 澳大利亚本地综合搜索引擎|http://www.webwombat.com.au]]
+
+
+##目录搜索引擎 search engine_content-index
+###[[Link Centre 网络目录和搜索引擎|https://www.linkcentre.com/]]
+###[[MacRAE'S BLUE BOOK 北美地区工业目录|https://www.macraesbluebook.com/]]
+###[[ExactSeek 网络搜索引擎和目录|http://www.exactseek.com/]]
+###[[Looksmart 目录导航式搜索引擎|https://www.looksmart.com/]]
+###[[DMOZ 开放式分类目录|https://www.dmoz.org]]
+###[[Google Directory Google网页目录|http://www.google.com/dirhp]]
+###[[Yebol美国|http://www.yebol.com/]]
+###[[Kellysearch 英国以目录搜索为主的国际商务平台|https://www.kellysearch.com/]]
+###[[Elizon 网络目录和搜索引擎|https://www.ezilon.com/]]
+###[[中港网 以中港经贸为主题的搜索目录|http://www.cepa.com.hk]]
+###[[Accoona 商务类搜索|http://www.accoona.com]]
+
+
+##社会化搜索 social search
+###[[Wajam 社会化社交搜索引擎|http://www.wajam.com/]]
+###[[Yoono 法国社会化搜索引擎|http://www.yoono.com/]]
+###[[Qloud 美国社会化音乐搜索服务|http://www.qloud.com]]
+###[[Social Mention 社会化搜索引擎|http://www.socialmention.com/]]
+###[[Aardvark 美国生活信息搜索|http://www.vark.com/]]
+###[[云云网 社会化搜索引擎|http://www.yunyun.com]]
+###[[Volunia 基于社会化搜索的网络|http://www.volunia.com/]]
+###[[Scour 社会化搜索引擎|http://www.scour.com/]]
+
+
+##元搜索引擎 search engine_meta 
+###[[WebCrawler 聚合式元搜索引擎|http://www.webcrawler.com/]]
+###[[dogpile 美国元搜索引擎|http://www.dogpile.com/]]
+###[[HotBot 集合式搜索引擎|https://www.hotbot.com/]]
+###[[Search.com 美国元搜索引擎|https://www.search.com/]]
+###[[Myallsearch 一键式多合一搜寻引擎|http://www.myallsearch.com/]]
+
+
+##语义搜索引擎 search engine_semantic
+###[[pingar 语义搜索平台|http://pingar.com/]]
+
+
+##移动搜索引擎 search engine_mobile
+###[[宜搜 中文移动搜索|http://easou.com/]]
+###[[百度无线 全球最大的中文手机搜索引擎|https://shouji.baidu.com/]]
+###[[神马 专注移动互联网的搜索引擎|https://m.sm.cn/]]
+###[[ChaCha 美国手机互联网搜索|http://www.chacha.com]]
+###[[宜搜 中文移动搜索|http://easou.com/]]
+###[[宜搜 中文移动搜索|http://easou.com/]]
+
+
+
+
+##新型搜索引擎 
+###[[Picular 颜色搜索引擎|https://picular.co/]]
+###[[izda 维吾尔搜索引擎|http://www.izda.com/]]
+###[[搜狗微信搜索|https://weixin.sogou.com/]]
+###[[Bird.so 小众搜索引擎|https://bird.so/]]
+###[[DeepSo 自定义聚合搜索引擎|http://deepso.io]]
+###[[MEZW 支持屏蔽功能的搜索引擎|https://so.mezw.com/]]
+###[[AI商用搜索 人工智能垂直搜索引擎|https://handbook.jiqizhixin.com/]]
+###[[Ecosia 绿色搜索引擎|https://www.ecosia.org/]]
+###[[ThinGa 儿童安全搜索引擎|http://thinga.com/]]
+###[[Qwant 法国搜索引擎|https://www.qwant.com/]]
+###[[KidRex 儿童安全搜索引擎|http://www.kidrex.org/]]
+###[[Oscobo 英国匿名搜索引擎|https://www.oscobo.com/]]
+###[[Lmgtfy 教你如何使用搜索引擎|http://lmgtfy.com/]]
+###[[Peekier 内容预览式搜索引擎|https://peekier.com/]]
+###[[Niice.co 设计师搜索引擎|https://niice.co/]]
+###[[SimilarSites 搜索类似网站|http://www.similarsites.com/]]
+###[[Zhout.com 互动式搜索引擎|https://picular.co/]]
+###[[Pictriev 面部相似搜索引擎|http://www.pictriev.com/]]
+###[[第九门 全球最大的搜索引擎外壳|http://www.9om.com/]]
+###[[Ixquick 全球功能最强大的跨资料库搜索引擎|https://www.ixquick.com/]]
+###[[Helioid 信息过滤搜索引擎|http://helioid.com/]]
+###[[搜霸天下 一站式的搜索引擎大全|http://www.soba8.com/]]
+
+
+
+##{{垂直搜索引擎 search engine_vertical}}
+
+
+
+
+
+
+
+
+
+
+
